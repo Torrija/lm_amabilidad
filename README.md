@@ -1,6 +1,6 @@
 Neurociencia de la Amabilidad - Jonathan Benito Sipos
 
-Este proyecto es una aplicación web interactiva que sintetiza y presenta de forma visual los conceptos clave de la conferencia del neurocientífico Jonathan Benito Sipos sobre la amabilidad como estrategia de supervivencia humana.
+Este proyecto es una aplicación web interactiva que sintetiza y presenta de forma visual los conceptos clave de la conferencia del neurocientífico Jonathan Benito Sipos sobre la amabilidad como estrategia de supervivencia humana. https://torrija.github.io/lm_amabilidad/
 
 🧠 Sobre el Contenido
 
